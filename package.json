@@ -1,0 +1,14 @@
+{
+  "name": "cookie-consent-scan",
+  "version": "1.0.0",
+  "description": "List the cookies and trackers a website sets before a visitor gives consent.",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "cookie-consent-scan": "bin/cookie-consent-scan.js" },
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "files": ["bin/", "src/", "README.md", "LICENSE"],
+  "dependencies": {
+    "playwright": "^1.66.1"
+  }
+}
